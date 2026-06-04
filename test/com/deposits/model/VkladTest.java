@@ -200,6 +200,45 @@ class VkladTest {
         assertEquals(expected, result);
     }
 
+    @Test
+    @DisplayName("getMaxStavka: повертає 0.0, якщо список рівнів ставок дорівнює null")
+    void testGetMaxStavka_Null() throws NoSuchFieldException, IllegalAccessException {
+        setField(vklad, "rivniStavok", null);
+        assertEquals(0.0, vklad.getMaxStavka());
+    }
+
+    @Test
+    @DisplayName("Перевірка всіх сеттерів та геттерів")
+    void testSettersAndGetters() {
+        vklad.setNazvaBanku("Альфа-Банк");
+        assertEquals("Альфа-Банк", vklad.getNazvaBanku());
+
+        vklad.setNazvaVkladu("Депозит Плюс");
+        assertEquals("Депозит Плюс", vklad.getNazvaVkladu());
+
+        vklad.setOpys("Опис вкладу");
+        assertEquals("Опис вкладу", vklad.getOpys());
+
+        vklad.setValyuta(Valyuta.EUR);
+        assertEquals(Valyuta.EUR, vklad.getValyuta());
+
+        vklad.setTerminMisyatsiv(24);
+        assertEquals(24, vklad.getTerminMisyatsiv());
+
+        vklad.setYeKapitalizatsiya(true);
+        assertTrue(vklad.isYeKapitalizatsiya());
+
+        List<RivenStavky> levels = List.of(new RivenStavky(0, 1000, 5.0));
+        vklad.setRivniStavok(levels);
+        assertEquals(levels, vklad.getRivniStavok());
+
+        vklad.setMozhnaPopovnyuvaty(true);
+        assertTrue(vklad.mozhnaPopovnyuvaty);
+
+        vklad.setMozhnaZnyatyDostrokovo(true);
+        assertTrue(vklad.mozhnaZnyatyDostrokovo);
+    }
+
     // ==========================================
     // Helper Method (Рефлексія)
     // ==========================================

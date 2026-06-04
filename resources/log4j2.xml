@@ -20,7 +20,7 @@
               smtpPort="465"
               smtpProtocol="smtps"
               smtpUsername="shibivska.a@gmail.com"
-              smtpPassword="p e z o n l o k g o q h z l o x"
+              smtpPassword="a t b i h n m k u k i h o a l k"
               bufferSize="1">
             <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
             <PatternLayout>

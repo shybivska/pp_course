@@ -31,4 +31,13 @@ public class RivenStavky {
     }
 
     public double getMinSuma() { return vidSumy; }
+
+    public RivenStavky() {
+    }
+
+    public RivenStavky(double vidSumy, double doSumy, double stavka) {
+        this.vidSumy = vidSumy;
+        this.doSumy = doSumy;
+        this.stavka = stavka;
+    }
 }

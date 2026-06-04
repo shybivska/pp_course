@@ -108,4 +108,40 @@ public abstract class Vklad {
     public String toString() {
         return String.format("%s \"%s\" (%s, %d міс.)", nazvaBanku, nazvaVkladu, valyuta, terminMisyatsiv);
     }
+
+    public void setNazvaVkladu(String nazvaVkladu) {
+        this.nazvaVkladu = nazvaVkladu;
+    }
+
+    public void setNazvaBanku(String nazvaBanku) {
+        this.nazvaBanku = nazvaBanku;
+    }
+
+    public void setOpys(String opys) {
+        this.opys = opys;
+    }
+
+    public void setValyuta(Valyuta valyuta) {
+        this.valyuta = valyuta;
+    }
+
+    public void setTerminMisyatsiv(int terminMisyatsiv) {
+        this.terminMisyatsiv = terminMisyatsiv;
+    }
+
+    public void setYeKapitalizatsiya(boolean yeKapitalizatsiya) {
+        this.yeKapitalizatsiya = yeKapitalizatsiya;
+    }
+
+    public void setRivniStavok(List<RivenStavky> rivniStavok) {
+        this.rivniStavok = rivniStavok;
+    }
+
+    public void setMozhnaPopovnyuvaty(boolean mozhnaPopovnyuvaty) {
+        this.mozhnaPopovnyuvaty = mozhnaPopovnyuvaty;
+    }
+
+    public void setMozhnaZnyatyDostrokovo(boolean mozhnaZnyatyDostrokovo) {
+        this.mozhnaZnyatyDostrokovo = mozhnaZnyatyDostrokovo;
+    }
 }

@@ -50,4 +50,8 @@ public class HnuchkyVklad extends Vklad {
     public boolean chyMozhnaZnyatyDostrokovo() {
         return true;
     }
+
+    public void setMaksSuma(double maksSuma) {
+        this.maksSuma = maksSuma;
+    }
 }
